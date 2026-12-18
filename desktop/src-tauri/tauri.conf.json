@@ -1,0 +1,47 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "SmokeDesk",
+  "version": "0.1.0",
+  "identifier": "com.androidsmoketest.smokedesk",
+  "build": {
+    "beforeDevCommand": {
+      "script": "dx serve --platform web --port 1420",
+      "cwd": "../dioxus-ui",
+      "wait": false
+    },
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": {
+      "script": "dx build --platform web --release",
+      "cwd": "../dioxus-ui"
+    },
+    "frontendDist": "../dioxus-ui/target/dx/smoke-desk-ui/release/web/public"
+  },
+  "app": {
+    "withGlobalTauri": true,
+    "windows": [
+      {
+        "title": "冒烟测试台 · SmokeDesk",
+        "label": "main",
+        "width": 1360,
+        "height": 860,
+        "minWidth": 1024,
+        "minHeight": 680,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.ico"
+    ]
+  }
+}

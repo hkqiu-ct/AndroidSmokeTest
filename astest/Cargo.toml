@@ -1,0 +1,14 @@
+[package]
+name = "astest"
+version = "0.1.0"
+edition = "2021"
+description = "YAML 脚本驱动的 Android 冒烟测试执行器（probe 探测坐标 / run 执行链路）"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+anyhow = "1"
+
+[profile.release]
+strip = true

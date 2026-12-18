@@ -1,0 +1,3 @@
+[submodule "com.chiteng.ctlabel"]
+	path = com.chiteng.ctlabel
+	url = https://github.com/hkqiu-ct/CtlabelCases.git

@@ -1,0 +1,11 @@
+[application]
+name = "smoke-desk-ui"
+default_platform = "web"
+asset_dir = "public"
+
+[web.app]
+title = "冒烟测试台 · SmokeDesk"
+
+[web.watcher]
+reload_html = true
+watch_path = ["src", "public"]
